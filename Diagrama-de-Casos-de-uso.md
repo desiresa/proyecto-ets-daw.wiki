@@ -1,9 +1,9 @@
 # Diagrama de Casos de Uso de Gestor DD
-
+<div align='center'>
 Este es el diagrama de casos de uso
 
 ![Diagrama caso de uso](https://github.com/desiresa/proyecto-ets-daw/blob/main/imagenes/caso-uso-almacen.png)
-
+</div>
 
 # **Índice**
 
@@ -31,6 +31,7 @@ Este es el diagrama de casos de uso
       - [Consultar](#id6.3)
       - [Modificar](#id6.4)
 
+<div align='justify'>
 
 ## Introducción<a name="id1"></a>
 El presente documento especifica el diagrama de casos de uso de una aplicación que pasará a ser el gestor de almacén de la empresa. Su nombre será GESTOR DD y tendrá como objetivo registrar productos en el almacén, acceder a ellos y a su ubicación.
