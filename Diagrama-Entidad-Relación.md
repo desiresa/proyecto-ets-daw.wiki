@@ -1,0 +1,1 @@
+Este modelo entidad-relación de Gestor DD, representa los componentes que participan en un proceso de la gestión de bases de datos, y como se relacionan entre sí.
