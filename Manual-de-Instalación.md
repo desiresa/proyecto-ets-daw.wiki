@@ -1,0 +1,1 @@
+# Requisitos de la aplicación de Gestor DD
