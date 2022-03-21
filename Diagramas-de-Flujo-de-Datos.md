@@ -1,0 +1,1 @@
+El presente diagrama nos muestra la información de cualquier proceso o sistema.
