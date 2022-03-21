@@ -39,12 +39,15 @@ El presente documento especifica el diagrama de casos de uso de una aplicación 
 ## Descripción<a name="id2"></a>
 Se desea diseñar una aplicación para la gestión del almacén de un taller mecánico. En este programa, el dueño del taller (actuando con privilegios de administrador) registra una serie de productos, así como modificar su precio, consultar la cantidad disponible y eliminarlos. Previamente deberá identificarse con su cuenta.
 
-El taller se identificará por un identificador (en este caso el CIF de la empresa), nombre, dirección y teléfono. Los productos se caracterizan por un código, nombre, descripción, cantidad disponible, precio de coste, precio de venta (con IGIC) e identificador del proveedor. Además del código del almacén,
-que nos indicará dónde encontrar el producto. Con todo lo anteriormente nombrado, un proveedor proporciona repuestos para diferentes vehículos. La información que se desea almacenar por cada proveedor es el identificador (en este caso su CIF), nombre, dirección y teléfono. En lo que respecta a los pedidos, estos tendrán un código de pedido, el identificador del proveedor,
-el identificador del producto, la fecha de la realización del pedido y cantidad. Un pedido puede tener uno o más productos diferentes.
-A la hora de las entregas de las mercancías, los proveedores incluirán un albarán con todos los detalles del pedido. Este contará con una sección con el CIF, nombre y dirección del proveedor;
-número de albarán y fecha de emisión; el nombre del taller, su CIF, su dirección; el código del producto, nombre, cantidad del mismo, precio unitario, subtotal, precio total con IGIC y precio total del albarán.
+El **taller** se identificará por un identificador (en este caso el CIF de la empresa), nombre, dirección y teléfono. 
 
+Los **productos** se caracterizan por un código, nombre, descripción, cantidad disponible, precio de coste, precio de venta (con IGIC) e identificador del proveedor. Además del código del almacén, que nos indicará dónde encontrar el producto.
+
+Con todo lo anteriormente nombrado, un **proveedor** proporciona repuestos para diferentes vehículos. La información que se desea almacenar por cada proveedor es el identificador (en este caso su CIF), nombre, dirección y teléfono.
+
+En lo que respecta a los **pedidos**, estos tendrán un código de pedido, el identificador del proveedor, el identificador del producto, la fecha de la realización del pedido y cantidad. Un pedido puede tener uno o más productos diferentes.
+
+A la hora de las entregas de las mercancías, los proveedores incluirán un **albarán** con todos los detalles del pedido. Este contará con una sección con el CIF, nombre y dirección del proveedor; número de albarán y fecha de emisión; el nombre del taller, su CIF, su dirección; el código del producto, nombre, cantidad del mismo, precio unitario, subtotal, precio total con IGIC y precio total del albarán.
 
 ## Especificación de actores<a name="id3"></a>
 
