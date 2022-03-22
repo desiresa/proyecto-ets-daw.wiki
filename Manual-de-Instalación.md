@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/desiresa/proyecto-ets-daw/main/imagenes/logotipo.png" alt="Logotipo Gestor DD"></img>
 </div>
 
-## Índice
+# Índice
 1. [Requisitos mínimos](#requisitos-mínimos) \
   1.1 [Hardware](#hardware) \
   1.2 [Software](#software) 
@@ -16,7 +16,9 @@
   3.2 [MacOS](#macos-) \
   3.3 [Linux](#linux-)
 
-## Requisitos mínimos
+<br />
+
+# Requisitos mínimos
 A continuación se detallan los requisitos mínimos para hacer uso de la aplicación:
 
 ### Hardware:
@@ -38,7 +40,7 @@ A continuación se detallan los requisitos mínimos para hacer uso de la aplicac
 
 <br />
 
-## Requisitos recomendados
+# Requisitos recomendados
 A continuación se detallan los requisitos recomendados para hacer uso de la aplicación:
 
 ### Hardware:
@@ -123,7 +125,5 @@ $ sudo apt install maven
 ```
 
 Y comprobamos que se ha instalado correctamente con el comando `$ mvn -version`.
-
-<br />
 
 ---
