@@ -60,7 +60,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Relaciones |  |
 | Referencias | Login, Gestionar Productos(modificar, eliminar, añadir, consultar), Gestionar Proveedores(añadir, eliminar, consultar, estadísticas |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Administrador<a name="id3.2"></a>
@@ -72,7 +72,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Relaciones |  |
 | Referencias | Gestionar Usuarios (añadir, eliminar, consultar, estadísticas) |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 | Atributo |  |  |
@@ -96,7 +96,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones | Gestionar productos, Gestionar proveedores |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Gestionar productos<a name="id4.2"></a>
@@ -111,7 +111,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones | Modificar, Eliminar, Añadir, Consultar |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Modificar<a name="id4.3"></a>
@@ -126,7 +126,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones | Gestionar productos |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Eliminar <a name="id4.4"></a>
@@ -141,7 +141,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Añadir<a name="id4.5"></a>
@@ -156,7 +156,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Consultar<a name="id4.6"></a>
@@ -171,7 +171,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Gestor proveedores<a name="id5"></a>
@@ -186,7 +186,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones | Añadir, eliminar, consultar, estadísticas |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Añadir<a name="id5.1"></a>
@@ -201,7 +201,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Eliminar<a name="id5.2"></a>
@@ -216,7 +216,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Consultar<a name="id5.3"></a>
@@ -231,7 +231,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Estadísticas<a name="id5.4"></a>
@@ -246,7 +246,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Modificar<a name="id5.5"></a>
@@ -261,7 +261,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Gestionar Usuarios<a name="id6"></a>
@@ -276,7 +276,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones | Añadir, Eliminar, Consultar, Modificar |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Añadir<a name="id6.1"></a>
@@ -291,7 +291,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Eliminar<a name="id6.2"></a>
@@ -306,7 +306,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Consultar<a name="id6.3"></a>
@@ -321,7 +321,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 ### Modificar<a name="id6.4"></a>
@@ -336,7 +336,7 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa |
+| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
 | Fecha | 02/03/2022 |
 
 
