@@ -10,7 +10,7 @@
         - [Instalación](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n#instalaci%C3%B3n)
         - [Manual de usuario](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Usuario-sobre-Gestor-DD)
 - [🇬🇧 Home 🇬🇧](https://github.com/desiresa/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-Home-%F0%9F%87%AC%F0%9F%87%A7)
-    - Application analysis
+    - [Application analysis](https://github.com/desiresa/proyecto-ets-daw/wiki/Application-analysis)
         - Use Case Diagram
         - Class Diagram
         - [Entity Relationship Diagram](https://github.com/desiresa/proyecto-ets-daw/wiki/Entity-Relationship-Diagram)
