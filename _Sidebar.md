@@ -1,5 +1,5 @@
 
-- [🇪🇸 Home 🇪🇸](https://github.com/desiresa/proyecto-ets-daw/wiki/%F0%9F%87%AA%F0%9F%87%B8-Home-%F0%9F%87%AA%F0%9F%87%B8)
+- [🇪🇸 Home 🇪🇸](https://github.com/desiresa/proyecto-ets-daw/wiki)
     - [Análisis de la aplicación](https://github.com/desiresa/proyecto-ets-daw/wiki/An%C3%A1lisis-de-la-aplicaci%C3%B3n)
         - [Diagrama de Casos de Uso](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagrama-de-Casos-de-uso)
         - [Diagrama de Clases](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagrama-de-Clases)
