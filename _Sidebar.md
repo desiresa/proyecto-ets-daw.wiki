@@ -1,0 +1,21 @@
+
+- [🇪🇸 Home 🇪🇸](https://github.com/desiresa/proyecto-ets-daw/wiki)
+    - Análisis de la aplicación 
+        - [Diagrama de Casos de Uso](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagrama-de-Casos-de-uso)
+        - [Diagrama de Clases](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagrama-de-Clases)
+        - [Diagrama Entidad Relación](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagrama-Entidad-Relaci%C3%B3n)
+        - [Diagrama de Flujo de Datos](https://github.com/desiresa/proyecto-ets-daw/wiki/Diagramas-de-Flujo-de-Datos)
+    - [Manual de Instalación](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n)
+        - [Requisitos del Sistema](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n#requisitos-de-la-aplicaci%C3%B3n-de-gestor-dd)
+        - [Instalación](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n#instalaci%C3%B3n)
+        - [Manual de usuario](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Usuario-sobre-Gestor-DD)
+- [🇬🇧 Home 🇬🇧](https://github.com/desiresa/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-Home-%F0%9F%87%AC%F0%9F%87%A7)
+    - Application analysis
+        - Use Case Diagram
+        - Class Diagram
+        - [Entity Relationship Diagram](https://github.com/desiresa/proyecto-ets-daw/wiki/Entity-Relationship-Diagram)
+        - Data Flow Diagram
+    - Installation Manual
+        - System Requirements
+        - Installation
+        - [User's Manual](https://github.com/desiresa/proyecto-ets-daw/wiki/User's-Manual)
