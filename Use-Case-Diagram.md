@@ -27,7 +27,7 @@ This is the Use Case Diagram.
       - [Query](#id5.3)
       - [Statistics](#id5.4)
       - [Modify](#id5.5)
-   - [Manage Users](#id6)
+   - [Manage Orders](#id6)
       - [Add](#id6.1)
       - [Delete](#id6.2)
       - [Query](#id6.3)
@@ -135,7 +135,7 @@ At the time of delivery of the goods, the suppliers will include a **delivery no
 
 ### Delete <a name="id4.4"></a>
 
-| Use Cases UC | Modify |
+| Use Cases UC | Delete |
 | --- | --- |
 | Sources | Gestor DD |
 | Actor | User |
@@ -179,3 +179,166 @@ At the time of delivery of the goods, the suppliers will include a **delivery no
 | Date | 02/03/2022 |
 
 ### Supplier Manager<a name="id5"></a>
+
+| Use Cases UC | Supplier Manager |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will be able to manage the suppliers |
+| Basic flow | The user will manage the suppliers |
+| Preconditions | Login |
+| Postconditions | Add, delete, query, statistics |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Add<a name="id5.1"></a>
+
+| Use Cases UC | Add |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will add the suppliers |
+| Basic flow | The user may add the suppliers at any time |
+| Preconditions | Manage suppliers |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Delete <a name="id5.2"></a>
+
+| Use Cases UC | Delete |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will delete the suppliers |
+| Basic flow | The user may delete the suppliers at any time |
+| Preconditions | Manage suppliers |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Query<a name="id5.3"></a>
+
+| Use Cases UC | Query |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will query the suppliers |
+| Basic flow | The user may query the suppliers at any time |
+| Preconditions | Manage suppliers |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Statistics<a name="id5.4"></a>
+
+| Use Cases UC | Statistics |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will be able to see the statistics of the orders and the products |
+| Basic flow | The user will have access to statistics of orders and products, along with their supplier. |
+| Preconditions | Manage suppliers |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Modify<a name="id5.5"></a>
+
+| Use Cases UC | Modify |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will be able to change the details of their supplierss |
+| Basic flow | The user will be able to modify the data stored in the application about its suppliers |
+| Preconditions | Manage suppliers |
+| Postconditions | |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Manage Orders<a name="id6"></a>
+
+| Use Cases UC | Manage Orders |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will be able to manage the orders |
+| Basic flow | The user will manage the orders |
+| Preconditions | Login |
+| Postconditions | Add, delete, query, modify |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Add<a name="id6.1"></a>
+
+| Use Cases UC | Add |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will add the orders |
+| Basic flow | The user may add the orders at any time |
+| Preconditions | Manage orders |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Delete <a name="id6.2"></a>
+
+| Use Cases UC | Delete |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will delete the orders |
+| Basic flow | The user may delete the orders at any time |
+| Preconditions | Manage orders |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Query<a name="id6.3"></a>
+
+| Use Cases UC | Query |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will query the orders |
+| Basic flow | The user may query the orders at any time |
+| Preconditions | Manage orders |
+| Postconditions |  |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
+
+### Modify<a name="id6.4"></a>
+
+| Use Cases UC | Modify |
+| --- | --- |
+| Sources | Gestor DD |
+| Actor | User |
+| Description | The user will modify the orders |
+| Basic flow |  The user may modify the orders at any time |
+| Preconditions | Manage orders |
+| Postconditions | |
+| Requirements |  |
+| Notes |  |
+| Authors | Desiré Sánchez Álvarez & Juan Diego Mesa Álvarez |
+| Date | 02/03/2022 |
