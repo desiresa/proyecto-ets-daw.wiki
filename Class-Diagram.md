@@ -24,6 +24,7 @@ The tables that makes up the diagram are detailed below:
 - **Warehouse**
     - Code: String
     - Product code: Product
+    - Administrator CIF: Administrator
     - Maximum quantity: int
     - Current quantity: int
 - **Product**
