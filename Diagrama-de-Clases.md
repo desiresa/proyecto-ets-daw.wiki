@@ -19,6 +19,7 @@ A continuación se detallan brevemente las tablas que conforman el diagrama:
     - CIF: String
     - Nombre: String
     - Email: String
+    - Contrasenia: String
 - **Almacén**
     - Código: String
     - Código producto: Producto
