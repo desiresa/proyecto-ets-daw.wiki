@@ -10,26 +10,26 @@ Este es el diagrama de casos de uso
 1. [Introducción](#id1)
 2. [Descripción](#id2)
 3. [Especificación de actores](#id3)
-   - [Usuario](#id3.1)
    - [Administrador](#id3.2)
 4. [Especificación de casos de uso](#id4)
    - [Login](#id4.1)
-   - [Gestionar productos](#id4.2)
+   - [Gestion](#id4.0)
+   - [Gestionar Productos](#id4.2)
       - [Modificar](#id4.3)
       - [Eliminar](#id4.4)
       - [Añadir](#id4.5)
       - [Consultar](#id4.6)
-   - [Gestionar proveedores](#id5)
+   - [Gestionar Proveedores](#id5)
       - [Añadir](#id5.1)
       - [Eliminar](#id5.2)
       - [Consultar](#id5.3)
       - [Estadísticas](#id5.4)
       - [Modificar](#id5.5)
-   - [Gestionar Usuarios](#id6)
-      - [Añadir](#id6.1)
+   - [Gestionar Pedidos](#id6)
+      - [Modificar](#id6.1)
       - [Eliminar](#id6.2)
-      - [Consultar](#id6.3)
-      - [Modificar](#id6.4)
+      - [Añadir](#id6.3)
+      - [Consultar](#id6.4)
 
 <div align='justify'>
 
@@ -51,36 +51,24 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 
 ## Especificación de actores<a name="id3"></a>
 
-### Usuario<a name="id3.1"></a>
-
-| Actor | Usuario |
-| --- | --- |
-| Descripción  | Podrá subir, registrar, modificar y consultar, productos y proveedores |
-| Características |  |
-| Relaciones |  |
-| Referencias | Login, Gestionar Productos(modificar, eliminar, añadir, consultar), Gestionar Proveedores(añadir, eliminar, consultar, estadísticas |
-| Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
-
 ### Administrador<a name="id3.2"></a>
 
 | Actor | Administrador |
 | --- | --- |
-| Descripción  | Podrá subir, registrar y consultar, productor y proveedores |
+| Descripción  | Podrá subir, registrar y consultar, productos, proveedores y pedidos |
 | Características |  |
 | Relaciones |  |
-| Referencias | Gestionar Usuarios (añadir, eliminar, consultar, estadísticas) |
+| Referencias | Login, Gestionar → Producto(modificar, eliminar, añadir, consultar), Pedidos(modificar, eliminar, añadir, consultar) Proveedores (añadir, eliminar, consultar, estadísticas) |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
 | Fecha | 02/03/2022 |
 
 | Atributo |  |  |
 | --- | --- | --- |
 | ID  | CIF de la empresa | String |
-| Nombre | Nombre del usuario | String |
-| Dirección  | Dirección del usuario | String |
-| Correo | Correo del Usuario | String |
+| Nombre | Nombre del administrador de la aplicacion | String |
+| Dirección  | Dirección del administrador | String |
+| Correo | Correo del administrador | String |
 
 ## Especificación de casos de uso<a name="id4"></a>
 
@@ -89,210 +77,225 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | Casos de Uso CU | Login |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario deberá iniciar sesión |
-| Flujo básico | El usuario deberá introducir sus datos |
+| Actor | Administrador |
+| Descripción | El administrador deberá iniciar sesión |
+| Flujo básico | El administrador deberá introducir sus datos |
 | Pre-condiciones |  |
-| Post-condiciones | Gestionar productos, Gestionar proveedores |
+| Post-condiciones | Gestionar productos, Gestionar proveedores, Gestionar pedidos |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
-### Gestionar productos<a name="id4.2"></a>
+### Gestionar <a name="id4.0"></a>
 
 | Casos de Uso CU | Login |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario podrá gestionar los productos |
-| Flujo básico | El usuario se hará cargo de gestionar productos |
+| Actor | Administrador |
+| Descripción | El administrador podrá gestionar los productos, proveedores y pedidos |
+| Flujo básico | El administrador se hará cargo de gestionar productos, proveedores y pedidos |
 | Pre-condiciones | Login |
-| Post-condiciones | Modificar, Eliminar, Añadir, Consultar |
+| Post-condiciones | Productos (Modificar, Eliminar, Añadir, Consultar), Pedidos(Modificar, Eliminar, Añadir, Consultar), Proveedores(Añadir, Eliminar, Consultar, Estadísticas, Modificar)  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
+
+### Gestionar Productos<a name="id4.2"></a>
+
+| Casos de Uso CU | Gestionar Productos |
+| --- | --- |
+| Fuentes | Gestor DD |
+| Actor | Administrador |
+| Descripción | El administrador podrá gestionar los productos |
+| Flujo básico | El administrador se hará cargo de gestionar los productos |
+| Pre-condiciones |  |
+| Post-condiciones | Productos (Añadir, Eliminar, Consultar, Modificar) |
+| Requerimientos |  |
+| Notas |  |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Modificar<a name="id4.3"></a>
 
 | Casos de Uso CU | Modificar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario cambiará los productos |
-| Flujo básico | El usuario podrá modificar los productos en cualquier momento |
-| Pre-condiciones |  |
-| Post-condiciones | Gestionar productos |
+| Actor | Administrador |
+| Descripción | El administrador cambiará los productos |
+| Flujo básico | El administrador podrá modificar los productos en cualquier momento |
+| Pre-condiciones | Gestionar |
+| Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Eliminar <a name="id4.4"></a>
 
 | Casos de Uso CU | Eliminar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario eliminará los productos |
-| Flujo básico | El usuario podrá eliminar los productos en cualquier momento |
-| Pre-condiciones | Gestionar productos |
+| Actor | Administrador |
+| Descripción | El administrador eliminará los productos |
+| Flujo básico | El administrador podrá eliminar los productos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Añadir<a name="id4.5"></a>
 
 | Casos de Uso CU | Añadir |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
+| Actor | Administrador |
 | Descripción | El usuario añadirá los productos |
-| Flujo básico | El usuario podrá añadir los productos en cualquier momento |
-| Pre-condiciones | Gestionar productos |
+| Flujo básico | El administrador podrá añadir los productos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Consultar<a name="id4.6"></a>
 
 | Casos de Uso CU | Consultar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario consultará los productos |
-| Flujo básico | El usuario podrá consultar los productos en cualquier momento |
-| Pre-condiciones | Gestionar productos |
+| Actor | Administrador |
+| Descripción | El administrador consultará los productos |
+| Flujo básico | El administrador podrá consultar los productos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
-### Gestor proveedores<a name="id5"></a>
+### Gestor Proveedores<a name="id5"></a>
 
 | Casos de Uso CU | Gestor proveedores |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario podrá gestionar los proveedores |
-| Flujo básico | El usuario se hará cargo de gestionar proveedores |
-| Pre-condiciones | Login |
-| Post-condiciones | Añadir, eliminar, consultar, estadísticas |
+| Actor | Administrador |
+| Descripción | El administrador podrá gestionar los proveedores |
+| Flujo básico | El administrador se hará cargo de gestionar proveedores |
+| Pre-condiciones | Gestionar |
+| Post-condiciones | Proveedores (Añadir, eliminar, consultar, estadísticas) |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Añadir<a name="id5.1"></a>
 
 | Casos de Uso CU | Añadir |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario añadirá a los proveedores |
-| Flujo básico | El usuario podrá añadir un proveedor en cualquier momento |
-| Pre-condiciones | Gestionar proveedores |
+| Actor | Administrador |
+| Descripción | El administrador añadirá a los proveedores |
+| Flujo básico | El administrador podrá añadir un proveedor en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Eliminar<a name="id5.2"></a>
 
 | Casos de Uso CU | Eliminar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario eliminará los proveedores |
-| Flujo básico | El usuario podrá eliminar los proveedores en cualquier momento |
-| Pre-condiciones | Gestionar proveedores |
+| Actor | Administrador |
+| Descripción | El administrador eliminará los proveedores |
+| Flujo básico | El administrador podrá eliminar los proveedores en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Consultar<a name="id5.3"></a>
 
 | Casos de Uso CU | Consultar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario consultará los proveedores |
-| Flujo básico | El usuario podrá consultar los productos en cualquier momento |
-| Pre-condiciones | Gestionar proveedores |
+| Actor | Administrador |
+| Descripción | El administrador consultará los proveedores |
+| Flujo básico | El administrador podrá consultar los productos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Estadísticas<a name="id5.4"></a>
 
 | Casos de Uso CU | Estadísticas |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario podrá ver las estadísticas de los pedidos, y los productos |
-| Flujo básico | El usuario tendrá acceso a unas estadísticas, de los pedidos y los productos, junto con su proveedor |
-| Pre-condiciones | Gestionar proveedores |
+| Actor | Administrador |
+| Descripción | El administrador podrá ver las estadísticas de los pedidos, y los productos |
+| Flujo básico | El administrador tendrá acceso a unas estadísticas, de los pedidos y los productos, junto con su proveedor |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Modificar<a name="id5.5"></a>
 
 | Casos de Uso CU | Modificar |
 | --- | --- |
 | Fuentes | Gestor DD |
-| Actor | Usuario |
-| Descripción | El usuario podrá cambiar los datos de sus proveedores |
-| Flujo básico | El usuario podrá modificar los datos almacenados en la aplicación sobre sus proveedores |
-| Pre-condiciones | Gestionar proveedores |
+| Actor | Administrador |
+| Descripción | El administrador podrá cambiar los datos de sus proveedores |
+| Flujo básico | El administrador podrá modificar los datos almacenados en la aplicación sobre sus proveedores |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
-### Gestionar Usuarios<a name="id6"></a>
+### Gestionar Pedidos<a name="id6"></a>
 
-| Casos de Uso CU | Gestionar Usuarios |
+| Casos de Uso CU | Gestionar Pedidos |
 | --- | --- |
 | Fuentes | Gestor DD |
 | Actor | Administrador |
-| Descripción | El administrador podrá gestionar los usuarios |
-| Flujo básico | El administrador se hará cargo de gestionar los usuarios |
+| Descripción | El administrador podrá gestionar los pedidos |
+| Flujo básico | El administrador se hará cargo de gestionar los pedidos |
 | Pre-condiciones |  |
-| Post-condiciones | Añadir, Eliminar, Consultar, Modificar |
+| Post-condiciones | Pedidos (Añadir, Eliminar, Consultar, Modificar) |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
-### Añadir<a name="id6.1"></a>
+### Modificar<a name="id6.1"></a>
 
-| Casos de Uso CU | Añadir |
+| Casos de Uso CU | Modificar |
 | --- | --- |
 | Fuentes | Gestor DD |
 | Actor | Administrador |
-| Descripción | El administrador añadirá a los usuarios |
-| Flujo básico | El administrador podrá añadir un usuario en cualquier momento |
-| Pre-condiciones | Gestionar Usuarios |
+| Descripción | El administrador cambiará los pedidos |
+| Flujo básico | El administrador podrá modificar los pedidos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 ### Eliminar<a name="id6.2"></a>
 
@@ -300,44 +303,44 @@ A la hora de las entregas de las mercancías, los proveedores incluirán un **al
 | --- | --- |
 | Fuentes | Gestor DD |
 | Actor | Administrador |
-| Descripción | El administrador eliminará a los usuarios |
-| Flujo básico | El administrador podrá eliminar un usuario en cualquier momento |
-| Pre-condiciones | Gestionar Usuarios |
+| Descripción | El administrador eliminará los pedidos |
+| Flujo básico | El administrador podrá eliminar los pedidos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
-### Consultar<a name="id6.3"></a>
+### Añadir<a name="id6.3"></a>
+
+| Casos de Uso CU | Añadir |
+| --- | --- |
+| Fuentes | Gestor DD |
+| Actor | Administrador |
+| Descripción | El administrador añadirá los pedidos |
+| Flujo básico | El administrador podrá añadir los pedidos en cualquier momento |
+| Pre-condiciones | Gestionar |
+| Post-condiciones |  |
+| Requerimientos |  |
+| Notas |  |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
+
+### Consultar<a name="id6.4"></a>
 
 | Casos de Uso CU | Consultar |
 | --- | --- |
 | Fuentes | Gestor DD |
 | Actor | Administrador |
-| Descripción | El administrador consultará los usuarios |
-| Flujo básico | El administrador podrá consultar los usuarios en cualquier momento |
-| Pre-condiciones | Gestionar Usuarios |
+| Descripción | El administrador consultará los pedidos |
+| Flujo básico | El administrador podrá consultar los pedidos en cualquier momento |
+| Pre-condiciones | Gestionar |
 | Post-condiciones |  |
 | Requerimientos |  |
 | Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
-
-### Modificar<a name="id6.4"></a>
-
-| Casos de Uso CU | Modificar |
-| --- | --- |
-| Fuentes | Gestor DD |
-| Actor | Administrador |
-| Descripción | El administrador cambiará los usuarios |
-| Flujo básico | El administrador podrá modificar los usuarios en cualquier momento |
-| Pre-condiciones | Gestionar Usuarios |
-| Post-condiciones |  |
-| Requerimientos |  |
-| Notas |  |
-| Autor | Desiré Sánchez Álvarez y Juan Diego Mesa Álvarez |
-| Fecha | 02/03/2022 |
+| Autor | Juan Diego Mesa Álvarez, Desiré Sánchez Álvarez |
+| Fecha | 24/04/2022 |
 
 
 
