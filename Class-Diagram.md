@@ -20,6 +20,7 @@ The tables that makes up the diagram are detailed below:
     - CIF: String
     - Name: String
     - Email: String
+    - Password : String
 - **Warehouse**
     - Code: String
     - Product code: Product
