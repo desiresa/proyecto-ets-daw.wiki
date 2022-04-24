@@ -7,7 +7,7 @@ En el presente diagrama de Clases de Uso, podemos apreciar las diferentes tablas
 
 <div align="center">
 
-![Diagrama de clases](https://github.com/desiresa/proyecto-ets-daw/blob/main/imagenes/clases-uso-almacen.png)
+![Diagrama de clases](https://github.com/desiresa/proyecto-ets-daw/blob/main/imagenes/diagrama-clases-gestordd.png)
 
 </div>
 
