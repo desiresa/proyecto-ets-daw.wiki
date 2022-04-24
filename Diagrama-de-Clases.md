@@ -23,6 +23,7 @@ A continuación se detallan brevemente las tablas que conforman el diagrama:
 - **Almacén**
     - Código: String
     - Código producto: Producto
+    - Código administrador: Administrador
     - Cantidad máxima: int
     - Cantidad actual:  int
 - **Producto**
