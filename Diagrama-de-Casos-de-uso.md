@@ -2,7 +2,7 @@
 <div align='center'>
 Este es el diagrama de casos de uso
 
-![Diagrama caso de uso](https://github.com/desiresa/proyecto-ets-daw/blob/main/imagenes/caso-uso-almacen.png)
+![Diagrama caso de uso](https://github.com/desiresa/proyecto-ets-daw/blob/main/imagenes/diagrama-caso-gestordd-es.png)
 </div>
 
 # **Índice**
