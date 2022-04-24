@@ -8,7 +8,7 @@ In this Class Diagram, we can see the different tables, attributes, and relation
 
 <div align="center">
 
-![Class Diagram](https://github.com/desiresa/proyecto-ets-daw/raw/main/imagenes/clases-uso-almacen.png)
+![Class Diagram](https://github.com/desiresa/proyecto-ets-daw/raw/main/imagenes/diagrama-clases-gestordd.png)
 
 </div>
 
