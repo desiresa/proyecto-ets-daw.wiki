@@ -9,7 +9,7 @@
         - [Requisitos del Sistema](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n#requisitos-de-la-aplicaci%C3%B3n-de-gestor-dd)
         - [Instalación](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Instalaci%C3%B3n#instalaci%C3%B3n)
         - [Manual de usuario](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-de-Usuario-sobre-Gestor-DD)
-    - Manual del Programador
+    - [Manual del Programador](https://github.com/desiresa/proyecto-ets-daw/wiki/Manual-del-Programador)
 - [🇬🇧 Home 🇬🇧](https://github.com/desiresa/proyecto-ets-daw/wiki/%F0%9F%87%AC%F0%9F%87%A7-Home-%F0%9F%87%AC%F0%9F%87%A7)
     - [Application analysis](https://github.com/desiresa/proyecto-ets-daw/wiki/Application-analysis)
         - [Use Case Diagram](https://github.com/desiresa/proyecto-ets-daw/wiki/Use-Case-Diagram)
