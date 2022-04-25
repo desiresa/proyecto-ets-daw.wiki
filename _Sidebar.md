@@ -20,4 +20,4 @@
         - [System Requirements](https://github.com/desiresa/proyecto-ets-daw/wiki/Installation-Manual#minimum-requirements)
         - [Installation](https://github.com/desiresa/proyecto-ets-daw/wiki/Installation-Manual#installation)
         - [User's Manual](https://github.com/desiresa/proyecto-ets-daw/wiki/User's-Manual)
-    - Programmer's manual
+    - [Programmer's manual](https://github.com/desiresa/proyecto-ets-daw/wiki/Programmer's-manual)
