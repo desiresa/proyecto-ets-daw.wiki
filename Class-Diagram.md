@@ -20,11 +20,9 @@ The tables that makes up the diagram are detailed below:
     - CIF: String
     - Name: String
     - Email: String
-    - Password : String
 - **Warehouse**
     - Code: String
     - Product code: Product
-    - Administrator CIF: Administrator
     - Maximum quantity: int
     - Current quantity: int
 - **Product**
@@ -35,7 +33,7 @@ The tables that makes up the diagram are detailed below:
     - Available quantity: int
     - Cost price: Double
     - Sales price: Double
-    - Supplier Code: String
+    - Supplier Code: Supplier
 - **Supplier**
     - CIF: String
     - Name: String
@@ -44,8 +42,9 @@ The tables that makes up the diagram are detailed below:
 - **Order**
     - Code: String
     - Product code: Product
+    - Cost price : Product
     - Supplier CIF: Supplier
-    - Order Date: Date
+    - Order Date: String
     - Quantity: int
     - Total: Double
     - Paid: boolean
