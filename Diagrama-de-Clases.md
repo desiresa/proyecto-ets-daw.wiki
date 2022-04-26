@@ -19,11 +19,9 @@ A continuación se detallan brevemente las tablas que conforman el diagrama:
     - CIF: String
     - Nombre: String
     - Email: String
-    - Contrasenia: String
 - **Almacén**
     - Código: String
     - Código producto: Producto
-    - Código administrador: Administrador
     - Cantidad máxima: int
     - Cantidad actual:  int
 - **Producto**
@@ -34,7 +32,7 @@ A continuación se detallan brevemente las tablas que conforman el diagrama:
     - Cantidad disponible: int
     - Precio coste: Double
     - Precio venta: Double
-    - Código proveedor: String
+    - Código proveedor: Proveedor
 - **Proveedor**
     - CIF: String
     - Nombre: String
@@ -43,8 +41,8 @@ A continuación se detallan brevemente las tablas que conforman el diagrama:
 - **Pedido**
     - Código: String
     - Código producto: Producto
-    - CIF Proveedor: Proveedor
-    - Fecha Pedido: Date
+    - Código Proveedor: Proveedor
+    - Fecha Pedido: String
     - Cantidad: int
     - Total: Double
     - Pagado: boolean
